@@ -1,0 +1,1224 @@
+{
+  "_about": "Nepal public holidays transcribed by hand from Nepal Rajpatra Part 5 notices (Ministry of Home Affairs). Only dated holidays are listed; weekly Saturdays are computed, not stored. 'weekday' is the weekday printed in the Gazette and is meant for a test against BikramSambatCalendar. A year missing from this file must show no holidays.",
+  "years": {
+    "2080": {
+      "source": {
+        "title": "नेपाल राजपत्र भाग ५, गृह मन्त्रालयको सूचना",
+        "volume": 72,
+        "number": 65,
+        "date_bs": "2079-12-02"
+      },
+      "undated": [
+        {
+          "ref": "2.१(त)",
+          "name_ne": "ईद (ईद उल फित्र)",
+          "name_en": "Eid ul-Fitr"
+        },
+        {
+          "ref": "2.१(थ)",
+          "name_ne": "बकर ईद (ईद उल अजहा)",
+          "name_en": "Eid ul-Adha"
+        },
+        {
+          "ref": "2.२(ग)",
+          "name_ne": "सिरुवा पावनीको दिन",
+          "name_en": "Siruwa Pawani (Jhapa, Morang, Sunsari, Siraha, Saptari)"
+        },
+        {
+          "ref": "5(ग)",
+          "name_ne": "मत्स्येन्द्रनाथको भोटो देखाउने जात्रा",
+          "name_en": "Bhoto Jatra"
+        },
+        {
+          "ref": "7.२(ख)",
+          "name_ne": "मोहम्मद जयन्तीका दिन",
+          "name_en": "Prophet Muhammad's birthday"
+        }
+      ],
+      "holidays": [
+        {
+          "month": 1,
+          "day": 1,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(क)",
+          "name_ne": "नव वर्ष",
+          "name_en": "Nepali New Year"
+        },
+        {
+          "month": 1,
+          "day": 22,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(ख)",
+          "name_ne": "चण्डी पूर्णिमा / बुद्ध जयन्ती / किराँत उभौली पर्व",
+          "name_en": "Chandi Purnima / Buddha Jayanti / Kirat Ubhauli"
+        },
+        {
+          "month": 5,
+          "day": 14,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "2.१(ग)",
+          "name_ne": "रक्षाबन्धन",
+          "name_en": "Raksha Bandhan"
+        },
+        {
+          "month": 5,
+          "day": 20,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "2.१(घ)",
+          "name_ne": "श्रीकृष्ण जन्माष्टमी",
+          "name_en": "Krishna Janmashtami"
+        },
+        {
+          "month": 6,
+          "day": 28,
+          "weekday": "Sun",
+          "scope": "national",
+          "ref": "2.१(ङ)",
+          "name_ne": "घटस्थापना",
+          "name_en": "Ghatasthapana"
+        },
+        {
+          "scope": "national",
+          "ref": "2.१(च)",
+          "name_ne": "दशैं बिदा",
+          "name_en": "Dashain holidays",
+          "from": {
+            "month": 7,
+            "day": 4,
+            "weekday": "Sat"
+          },
+          "to": {
+            "month": 7,
+            "day": 9,
+            "weekday": "Thu"
+          }
+        },
+        {
+          "scope": "national",
+          "ref": "2.१(छ)",
+          "name_ne": "तिहार बिदा",
+          "name_en": "Tihar holidays",
+          "from": {
+            "month": 7,
+            "day": 26,
+            "weekday": "Sun"
+          },
+          "to": {
+            "month": 7,
+            "day": 30,
+            "weekday": "Thu"
+          }
+        },
+        {
+          "month": 8,
+          "day": 3,
+          "weekday": "Sun",
+          "scope": "national",
+          "ref": "2.१(ज)",
+          "name_ne": "छठ पर्व",
+          "name_en": "Chhath Parva"
+        },
+        {
+          "month": 9,
+          "day": 9,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "2.१(झ)",
+          "name_ne": "क्रिसमस डे",
+          "name_en": "Christmas Day"
+        },
+        {
+          "month": 9,
+          "day": 10,
+          "weekday": "Tue",
+          "scope": "national",
+          "ref": "2.१(ञ)",
+          "name_ne": "धान्य पूर्णिमा / किराँत उधौली पर्व / योमरी पुन्हि",
+          "name_en": "Dhanya Purnima / Udhauli / Yomari Punhi"
+        },
+        {
+          "month": 9,
+          "day": 15,
+          "weekday": "Sun",
+          "scope": "national",
+          "ref": "2.१(ट)",
+          "name_ne": "तमु ल्होसार",
+          "name_en": "Tamu Lhosar"
+        },
+        {
+          "month": 10,
+          "day": 1,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "2.१(ठ)",
+          "name_ne": "माघी पर्व / माघे सङ्क्रान्ति",
+          "name_en": "Maghi / Maghe Sankranti"
+        },
+        {
+          "month": 10,
+          "day": 27,
+          "weekday": "Sat",
+          "scope": "national",
+          "ref": "2.१(ड)",
+          "name_ne": "सोनम ल्होसार",
+          "name_en": "Sonam Lhosar"
+        },
+        {
+          "month": 11,
+          "day": 25,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(ढ)",
+          "name_ne": "महाशिवरात्री",
+          "name_en": "Maha Shivaratri"
+        },
+        {
+          "month": 11,
+          "day": 28,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "2.१(ण)",
+          "name_ne": "ग्याल्पो ल्होसार",
+          "name_en": "Gyalpo Lhosar"
+        },
+        {
+          "month": 12,
+          "day": 11,
+          "weekday": "Sun",
+          "scope": "regional",
+          "ref": "2.१(द)",
+          "name_ne": "फागुपूर्णिमा (हिमाली र पहाडी ५६ जिल्ला)",
+          "name_en": "Fagu Purnima (56 hill/mountain districts)",
+          "regions": "hill-mountain-56"
+        },
+        {
+          "month": 12,
+          "day": 12,
+          "weekday": "Mon",
+          "scope": "regional",
+          "ref": "2.१(द)",
+          "name_ne": "फागुपूर्णिमा (तराईका देहायका जिल्ला)",
+          "name_en": "Fagu Purnima (listed Terai districts)",
+          "regions": "terai-listed"
+        },
+        {
+          "month": 5,
+          "day": 7,
+          "weekday": "Thu",
+          "scope": "community",
+          "ref": "2.२(क)",
+          "name_ne": "गौरा पर्व",
+          "name_en": "Gaura Parva"
+        },
+        {
+          "month": 5,
+          "day": 14,
+          "weekday": "Thu",
+          "scope": "community",
+          "ref": "2.२(ख)",
+          "name_ne": "गाईजात्रा (देशभरका नेवार)",
+          "name_en": "Gai Jatra (Newar community nationwide)"
+        },
+        {
+          "month": 6,
+          "day": 1,
+          "weekday": "Mon",
+          "scope": "women",
+          "ref": "3(क)",
+          "name_ne": "हरितालिका (तीज) व्रत",
+          "name_en": "Haritalika Teej"
+        },
+        {
+          "month": 6,
+          "day": 20,
+          "weekday": "Sat",
+          "scope": "women",
+          "ref": "3(ख)",
+          "name_ne": "जितिया पर्व",
+          "name_en": "Jitiya Parva"
+        },
+        {
+          "month": 11,
+          "day": 2,
+          "weekday": "Wed",
+          "scope": "education",
+          "ref": "4",
+          "name_ne": "वसन्त पञ्चमी",
+          "name_en": "Basanta Panchami"
+        },
+        {
+          "month": 5,
+          "day": 14,
+          "weekday": "Thu",
+          "scope": "kathmandu-valley",
+          "ref": "5(क)",
+          "name_ne": "गाईजात्रा",
+          "name_en": "Gai Jatra"
+        },
+        {
+          "month": 6,
+          "day": 11,
+          "weekday": "Thu",
+          "scope": "kathmandu-valley",
+          "ref": "5(ख)",
+          "name_ne": "इन्द्रजात्रा",
+          "name_en": "Indra Jatra"
+        },
+        {
+          "month": 12,
+          "day": 26,
+          "weekday": "Mon",
+          "scope": "kathmandu-valley",
+          "ref": "5(घ)",
+          "name_ne": "घोडेजात्रा",
+          "name_en": "Ghode Jatra"
+        },
+        {
+          "month": 1,
+          "day": 18,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "6.१(क)",
+          "name_ne": "विश्व मजदुर दिवस",
+          "name_en": "International Labour Day"
+        },
+        {
+          "month": 2,
+          "day": 15,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "6.१(ख)",
+          "name_ne": "गणतन्त्र दिवस",
+          "name_en": "Republic Day"
+        },
+        {
+          "month": 6,
+          "day": 3,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "6.१(ग)",
+          "name_ne": "संविधान दिवस (राष्ट्रिय दिवस)",
+          "name_en": "Constitution Day"
+        },
+        {
+          "month": 11,
+          "day": 1,
+          "weekday": "Tue",
+          "scope": "national",
+          "ref": "6.१(घ)",
+          "name_ne": "जनयुद्ध दिवस",
+          "name_en": "People's War Day",
+          "cancelled": true,
+          "cancelled_by": "2081 सूचना २"
+        },
+        {
+          "month": 11,
+          "day": 7,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "6.१(ङ)",
+          "name_ne": "राष्ट्रिय प्रजातन्त्र दिवस",
+          "name_en": "Democracy Day"
+        },
+        {
+          "month": 11,
+          "day": 25,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "6.१(च)",
+          "name_ne": "अन्तर्राष्ट्रिय महिला दिवस",
+          "name_en": "International Women's Day"
+        },
+        {
+          "month": 8,
+          "day": 17,
+          "weekday": "Sun",
+          "scope": "disability",
+          "ref": "6.२",
+          "name_ne": "अन्तर्राष्ट्रिय अपाङ्गता दिवस",
+          "name_en": "International Day of Persons with Disabilities"
+        },
+        {
+          "month": 1,
+          "day": 22,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "7.१(क)",
+          "name_ne": "बुद्ध जयन्ती",
+          "name_en": "Buddha Jayanti"
+        },
+        {
+          "month": 9,
+          "day": 27,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "7.१(ख)",
+          "name_ne": "पृथ्वी जयन्ती (राष्ट्रिय एकता दिवस)",
+          "name_en": "Prithvi Jayanti (National Unity Day)"
+        },
+        {
+          "month": 7,
+          "day": 25,
+          "weekday": "Sat",
+          "scope": "community-birth-anniversary",
+          "ref": "7.२(क)",
+          "name_ne": "फाल्गुनन्द जयन्ती (किराँत)",
+          "name_en": "Falgunanda Jayanti (Kirat)"
+        },
+        {
+          "month": 8,
+          "day": 11,
+          "weekday": "Mon",
+          "scope": "community-birth-anniversary",
+          "ref": "7.२(ग)",
+          "name_ne": "गुरु नानक जयन्ती (सिख)",
+          "name_en": "Guru Nanak Jayanti (Sikh)"
+        },
+        {
+          "month": 2,
+          "day": 21,
+          "weekday": "Sun",
+          "scope": "office-open",
+          "ref": "8(क)",
+          "name_ne": "जातीय भेदभाव तथा छुवाछुत उन्मूलन राष्ट्रिय दिवस (कार्यालय खुल्ने)",
+          "name_en": "Caste Discrimination Eradication Day (offices open)"
+        },
+        {
+          "month": 5,
+          "day": 22,
+          "weekday": "Fri",
+          "scope": "office-open",
+          "ref": "8(ख)",
+          "name_ne": "निजामती सेवा दिवस (कार्यालय खुल्ने)",
+          "name_en": "Civil Service Day (offices open)"
+        },
+        {
+          "month": 10,
+          "day": 16,
+          "weekday": "Tue",
+          "scope": "office-open",
+          "ref": "8(ग)",
+          "name_ne": "सहिद दिवस (कार्यालय खुल्ने)",
+          "name_en": "Martyrs' Day (offices open)"
+        }
+      ]
+    },
+    "2081": {
+      "source": {
+        "title": "नेपाल राजपत्र भाग ५, गृह मन्त्रालयको सूचना १ (सूचना २ ले २०८० साल फागुन १ को जनयुद्ध दिवस बिदा कायम नरहने भनेको)",
+        "volume": 73,
+        "number": 54,
+        "date_bs": "2080-10-29"
+      },
+      "undated": [
+        {
+          "ref": "2.१(थ)",
+          "name_ne": "ईद (ईद उल फित्र)",
+          "name_en": "Eid ul-Fitr"
+        },
+        {
+          "ref": "2.१(द)",
+          "name_ne": "बकर ईद (ईद उल अजहा)",
+          "name_en": "Eid ul-Adha"
+        },
+        {
+          "ref": "2.२(ग)",
+          "name_ne": "सिरुवा पावनीको दिन",
+          "name_en": "Siruwa Pawani (Jhapa, Morang, Sunsari, Siraha, Saptari)"
+        },
+        {
+          "ref": "5(ग)",
+          "name_ne": "मत्स्येन्द्रनाथको भोटो देखाउने जात्रा",
+          "name_en": "Bhoto Jatra"
+        },
+        {
+          "ref": "7.२(ख)",
+          "name_ne": "मोहम्मद जयन्तीका दिन",
+          "name_en": "Prophet Muhammad's birthday"
+        }
+      ],
+      "holidays": [
+        {
+          "month": 1,
+          "day": 1,
+          "weekday": "Sat",
+          "scope": "national",
+          "ref": "2.१(क)",
+          "name_ne": "नव वर्ष",
+          "name_en": "Nepali New Year"
+        },
+        {
+          "month": 1,
+          "day": 5,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "2.१(ख)",
+          "name_ne": "रामनवमी",
+          "name_en": "Ram Navami"
+        },
+        {
+          "month": 2,
+          "day": 10,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "2.१(ग)",
+          "name_ne": "चण्डी पूर्णिमा / बुद्ध जयन्ती / किराँत उभौली पर्व",
+          "name_en": "Chandi Purnima / Buddha Jayanti / Kirat Ubhauli"
+        },
+        {
+          "month": 5,
+          "day": 3,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "2.१(घ)",
+          "name_ne": "रक्षाबन्धन",
+          "name_en": "Raksha Bandhan"
+        },
+        {
+          "month": 5,
+          "day": 10,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "2.१(ङ)",
+          "name_ne": "श्रीकृष्ण जन्माष्टमी",
+          "name_en": "Krishna Janmashtami"
+        },
+        {
+          "month": 6,
+          "day": 17,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "2.१(च)",
+          "name_ne": "घटस्थापना",
+          "name_en": "Ghatasthapana"
+        },
+        {
+          "scope": "national",
+          "ref": "2.१(छ)",
+          "name_ne": "दशैं बिदा",
+          "name_en": "Dashain holidays",
+          "from": {
+            "month": 6,
+            "day": 24,
+            "weekday": "Thu"
+          },
+          "to": {
+            "month": 6,
+            "day": 28,
+            "weekday": "Mon"
+          }
+        },
+        {
+          "scope": "national",
+          "ref": "2.१(ज)",
+          "name_ne": "तिहार बिदा",
+          "name_en": "Tihar holidays",
+          "from": {
+            "month": 7,
+            "day": 15,
+            "weekday": "Thu"
+          },
+          "to": {
+            "month": 7,
+            "day": 19,
+            "weekday": "Mon"
+          }
+        },
+        {
+          "month": 7,
+          "day": 22,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "2.१(झ)",
+          "name_ne": "छठ पर्व",
+          "name_en": "Chhath Parva"
+        },
+        {
+          "month": 9,
+          "day": 10,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "2.१(ञ)",
+          "name_ne": "क्रिसमस डे",
+          "name_en": "Christmas Day"
+        },
+        {
+          "month": 8,
+          "day": 30,
+          "weekday": "Sun",
+          "scope": "national",
+          "ref": "2.१(ट)",
+          "name_ne": "धान्य पूर्णिमा / किराँत उधौली पर्व / योमरी पुन्हि",
+          "name_en": "Dhanya Purnima / Udhauli / Yomari Punhi"
+        },
+        {
+          "month": 9,
+          "day": 15,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "2.१(ठ)",
+          "name_ne": "तमु ल्होसार",
+          "name_en": "Tamu Lhosar"
+        },
+        {
+          "month": 10,
+          "day": 1,
+          "weekday": "Tue",
+          "scope": "national",
+          "ref": "2.१(ड)",
+          "name_ne": "माघी पर्व / माघे सङ्क्रान्ति",
+          "name_en": "Maghi / Maghe Sankranti"
+        },
+        {
+          "month": 10,
+          "day": 17,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "2.१(ढ)",
+          "name_ne": "सोनम ल्होसार",
+          "name_en": "Sonam Lhosar"
+        },
+        {
+          "month": 11,
+          "day": 14,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "2.१(ण)",
+          "name_ne": "महाशिवरात्री",
+          "name_en": "Maha Shivaratri"
+        },
+        {
+          "month": 11,
+          "day": 16,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(त)",
+          "name_ne": "ग्याल्पो ल्होसार",
+          "name_en": "Gyalpo Lhosar"
+        },
+        {
+          "month": 11,
+          "day": 29,
+          "weekday": "Thu",
+          "scope": "regional",
+          "ref": "2.१(ध)",
+          "name_ne": "फागुपूर्णिमा (हिमाली र पहाडी ५६ जिल्ला)",
+          "name_en": "Fagu Purnima (56 hill/mountain districts)",
+          "regions": "hill-mountain-56"
+        },
+        {
+          "month": 12,
+          "day": 1,
+          "weekday": "Fri",
+          "scope": "regional",
+          "ref": "2.१(ध)",
+          "name_ne": "फागुपूर्णिमा (तराईका देहायका जिल्ला)",
+          "name_en": "Fagu Purnima (listed Terai districts)",
+          "regions": "terai-listed"
+        },
+        {
+          "month": 5,
+          "day": 4,
+          "weekday": "Tue",
+          "scope": "community",
+          "ref": "2.२(क)",
+          "name_ne": "गाईजात्रा (देशभरका नेवार)",
+          "name_en": "Gai Jatra (Newar community nationwide)"
+        },
+        {
+          "month": 5,
+          "day": 10,
+          "weekday": "Mon",
+          "scope": "community",
+          "ref": "2.२(ख)",
+          "name_ne": "गौरा पर्व",
+          "name_en": "Gaura Parva"
+        },
+        {
+          "month": 5,
+          "day": 21,
+          "weekday": "Fri",
+          "scope": "women",
+          "ref": "3(क)",
+          "name_ne": "हरितालिका (तीज) व्रत",
+          "name_en": "Haritalika Teej"
+        },
+        {
+          "month": 6,
+          "day": 9,
+          "weekday": "Wed",
+          "scope": "women",
+          "ref": "3(ख)",
+          "name_ne": "जितिया पर्व",
+          "name_en": "Jitiya Parva"
+        },
+        {
+          "month": 10,
+          "day": 21,
+          "weekday": "Mon",
+          "scope": "education",
+          "ref": "4",
+          "name_ne": "वसन्त पञ्चमी",
+          "name_en": "Basanta Panchami"
+        },
+        {
+          "month": 5,
+          "day": 4,
+          "weekday": "Tue",
+          "scope": "kathmandu-valley",
+          "ref": "5(क)",
+          "name_ne": "गाईजात्रा",
+          "name_en": "Gai Jatra"
+        },
+        {
+          "month": 6,
+          "day": 1,
+          "weekday": "Tue",
+          "scope": "kathmandu-valley",
+          "ref": "5(ख)",
+          "name_ne": "इन्द्रजात्रा",
+          "name_en": "Indra Jatra"
+        },
+        {
+          "month": 12,
+          "day": 16,
+          "weekday": "Sat",
+          "scope": "kathmandu-valley",
+          "ref": "5(घ)",
+          "name_ne": "घोडेजात्रा",
+          "name_en": "Ghode Jatra"
+        },
+        {
+          "month": 1,
+          "day": 19,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "6.१(क)",
+          "name_ne": "विश्व मजदुर दिवस",
+          "name_en": "International Labour Day"
+        },
+        {
+          "month": 2,
+          "day": 15,
+          "weekday": "Tue",
+          "scope": "national",
+          "ref": "6.१(ख)",
+          "name_ne": "गणतन्त्र दिवस",
+          "name_en": "Republic Day"
+        },
+        {
+          "month": 6,
+          "day": 3,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "6.१(ग)",
+          "name_ne": "संविधान दिवस (राष्ट्रिय दिवस)",
+          "name_en": "Constitution Day"
+        },
+        {
+          "month": 10,
+          "day": 16,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "6.१(घ)",
+          "name_ne": "सहिद दिवस",
+          "name_en": "Martyrs' Day"
+        },
+        {
+          "month": 11,
+          "day": 7,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "6.१(ङ)",
+          "name_ne": "राष्ट्रिय प्रजातन्त्र दिवस",
+          "name_en": "Democracy Day"
+        },
+        {
+          "month": 11,
+          "day": 24,
+          "weekday": "Sat",
+          "scope": "national",
+          "ref": "6.१(च)",
+          "name_ne": "अन्तर्राष्ट्रिय महिला दिवस",
+          "name_en": "International Women's Day"
+        },
+        {
+          "month": 8,
+          "day": 18,
+          "weekday": "Tue",
+          "scope": "disability",
+          "ref": "6.२",
+          "name_ne": "अन्तर्राष्ट्रिय अपाङ्गता दिवस",
+          "name_en": "International Day of Persons with Disabilities"
+        },
+        {
+          "month": 2,
+          "day": 10,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "7.१(क)",
+          "name_ne": "बुद्ध जयन्ती",
+          "name_en": "Buddha Jayanti"
+        },
+        {
+          "month": 9,
+          "day": 27,
+          "weekday": "Sat",
+          "scope": "national",
+          "ref": "7.१(ख)",
+          "name_ne": "पृथ्वी जयन्ती (राष्ट्रिय एकता दिवस)",
+          "name_en": "Prithvi Jayanti (National Unity Day)"
+        },
+        {
+          "month": 7,
+          "day": 25,
+          "weekday": "Sun",
+          "scope": "community-birth-anniversary",
+          "ref": "7.२(क)",
+          "name_ne": "फाल्गुनन्द जयन्ती (किराँत)",
+          "name_en": "Falgunanda Jayanti (Kirat)"
+        },
+        {
+          "month": 7,
+          "day": 30,
+          "weekday": "Fri",
+          "scope": "community-birth-anniversary",
+          "ref": "7.२(ग)",
+          "name_ne": "गुरु नानक जयन्ती (सिख)",
+          "name_en": "Guru Nanak Jayanti (Sikh)"
+        },
+        {
+          "month": 2,
+          "day": 21,
+          "weekday": "Mon",
+          "scope": "office-open",
+          "ref": "8(क)",
+          "name_ne": "जातीय भेदभाव तथा छुवाछुत उन्मूलन राष्ट्रिय दिवस (कार्यालय खुल्ने)",
+          "name_en": "Caste Discrimination Eradication Day (offices open)"
+        },
+        {
+          "month": 5,
+          "day": 22,
+          "weekday": "Sat",
+          "scope": "office-open",
+          "ref": "8(ख)",
+          "name_ne": "निजामती सेवा दिवस (कार्यालय खुल्ने)",
+          "name_en": "Civil Service Day (offices open)"
+        }
+      ]
+    },
+    "2083": {
+      "source": {
+        "title": "नेपाल राजपत्र भाग ५, गृह मन्त्रालयको सूचना",
+        "volume": 75,
+        "number": 67,
+        "date_bs": "2082-11-18"
+      },
+      "undated": [
+        {
+          "ref": "2.१(त)",
+          "name_ne": "ईद (ईद उल फित्र)",
+          "name_en": "Eid ul-Fitr"
+        },
+        {
+          "ref": "2.१(थ)",
+          "name_ne": "बकर ईद (ईद उल अजहा)",
+          "name_en": "Eid ul-Adha"
+        },
+        {
+          "ref": "2.२(घ)",
+          "name_ne": "सिरुवा पावनीको दिन",
+          "name_en": "Siruwa Pawani (Jhapa, Morang, Sunsari, Siraha, Saptari)"
+        },
+        {
+          "ref": "5(ग)",
+          "name_ne": "मत्स्येन्द्रनाथको भोटो देखाउने जात्रा",
+          "name_en": "Bhoto Jatra"
+        },
+        {
+          "ref": "7.२(ख)",
+          "name_ne": "मोहम्मद जयन्तीका दिन",
+          "name_en": "Prophet Muhammad's birthday"
+        },
+        {
+          "ref": "7.२(ग)",
+          "name_ne": "गुरु नानक जयन्तीका दिन",
+          "name_en": "Guru Nanak Jayanti"
+        }
+      ],
+      "holidays": [
+        {
+          "month": 1,
+          "day": 1,
+          "weekday": "Tue",
+          "scope": "national",
+          "ref": "2.१(क)",
+          "name_ne": "नव वर्ष",
+          "name_en": "Nepali New Year"
+        },
+        {
+          "month": 1,
+          "day": 18,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(ख)",
+          "name_ne": "चण्डी पूर्णिमा / बुद्ध जयन्ती / किराँत उभौली पर्व",
+          "name_en": "Chandi Purnima / Buddha Jayanti / Kirat Ubhauli"
+        },
+        {
+          "month": 5,
+          "day": 12,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(ग)",
+          "name_ne": "रक्षाबन्धन",
+          "name_en": "Raksha Bandhan"
+        },
+        {
+          "month": 5,
+          "day": 19,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(घ)",
+          "name_ne": "श्रीकृष्ण जन्माष्टमी",
+          "name_en": "Krishna Janmashtami"
+        },
+        {
+          "month": 6,
+          "day": 25,
+          "weekday": "Sun",
+          "scope": "national",
+          "ref": "2.१(ङ)",
+          "name_ne": "घटस्थापना",
+          "name_en": "Ghatasthapana"
+        },
+        {
+          "scope": "national",
+          "ref": "2.१(च)",
+          "name_ne": "दशैं बिदा",
+          "name_en": "Dashain holidays",
+          "from": {
+            "month": 6,
+            "day": 31,
+            "weekday": "Sat"
+          },
+          "to": {
+            "month": 7,
+            "day": 6,
+            "weekday": "Fri"
+          }
+        },
+        {
+          "scope": "national",
+          "ref": "2.१(छ)",
+          "name_ne": "तिहार बिदा",
+          "name_en": "Tihar holidays",
+          "from": {
+            "month": 7,
+            "day": 22,
+            "weekday": "Sun"
+          },
+          "to": {
+            "month": 7,
+            "day": 26,
+            "weekday": "Thu"
+          }
+        },
+        {
+          "month": 7,
+          "day": 29,
+          "weekday": "Sun",
+          "scope": "national",
+          "ref": "2.१(ज)",
+          "name_ne": "छठ पर्व",
+          "name_en": "Chhath Parva"
+        },
+        {
+          "month": 9,
+          "day": 9,
+          "weekday": "Thu",
+          "scope": "national",
+          "ref": "2.१(झ)",
+          "name_ne": "धान्य पूर्णिमा / किराँत उधौली पर्व / योमरी पुन्हि / ज्यापू दिवस",
+          "name_en": "Dhanya Purnima / Udhauli / Yomari Punhi / Jyapu Diwas"
+        },
+        {
+          "month": 9,
+          "day": 10,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(ञ)",
+          "name_ne": "क्रिसमस डे",
+          "name_en": "Christmas Day"
+        },
+        {
+          "month": 9,
+          "day": 15,
+          "weekday": "Wed",
+          "scope": "national",
+          "ref": "2.१(ट)",
+          "name_ne": "तमू ल्होछार",
+          "name_en": "Tamu Lhosar"
+        },
+        {
+          "month": 10,
+          "day": 1,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "2.१(ठ)",
+          "name_ne": "माघी पर्व / माघे सङ्क्रान्ति",
+          "name_en": "Maghi / Maghe Sankranti"
+        },
+        {
+          "month": 10,
+          "day": 24,
+          "weekday": "Sun",
+          "scope": "national",
+          "ref": "2.१(ड)",
+          "name_ne": "सोनम ल्होछार",
+          "name_en": "Sonam Lhosar"
+        },
+        {
+          "month": 11,
+          "day": 22,
+          "weekday": "Sat",
+          "scope": "national",
+          "ref": "2.१(ढ)",
+          "name_ne": "महाशिवरात्री",
+          "name_en": "Maha Shivaratri"
+        },
+        {
+          "month": 11,
+          "day": 25,
+          "weekday": "Tue",
+          "scope": "national",
+          "ref": "2.१(ण)",
+          "name_ne": "ग्याल्पो ल्होसार",
+          "name_en": "Gyalpo Lhosar"
+        },
+        {
+          "month": 12,
+          "day": 7,
+          "weekday": "Sun",
+          "scope": "regional",
+          "ref": "2.१(द)",
+          "name_ne": "फागुपूर्णिमा (हिमाली र पहाडी ५६ जिल्ला)",
+          "name_en": "Fagu Purnima (56 hill/mountain districts)",
+          "regions": "hill-mountain-56"
+        },
+        {
+          "month": 12,
+          "day": 8,
+          "weekday": "Mon",
+          "scope": "regional",
+          "ref": "2.१(द)",
+          "name_ne": "फागुपूर्णिमा (तराईका देहायका जिल्ला)",
+          "name_en": "Fagu Purnima (listed Terai districts)",
+          "regions": "terai-listed"
+        },
+        {
+          "month": 5,
+          "day": 13,
+          "weekday": "Sat",
+          "scope": "community",
+          "ref": "2.२(क)",
+          "name_ne": "गाईजात्रा (देशभरका नेवार)",
+          "name_en": "Gai Jatra (Newar community nationwide)"
+        },
+        {
+          "month": 5,
+          "day": 19,
+          "weekday": "Fri",
+          "scope": "community",
+          "ref": "2.२(ख)",
+          "name_ne": "गौरा पर्व",
+          "name_en": "Gaura Parva"
+        },
+        {
+          "month": 9,
+          "day": 15,
+          "weekday": "Wed",
+          "scope": "community",
+          "ref": "2.२(ग)",
+          "name_ne": "दुरा म्हैप्रु नकुमा (देशभरका दुरा समुदाय)",
+          "name_en": "Dura Mhaipru Nakuma (Dura community nationwide)"
+        },
+        {
+          "month": 5,
+          "day": 29,
+          "weekday": "Mon",
+          "scope": "women",
+          "ref": "3(क)",
+          "name_ne": "हरितालिका (तीज) व्रत",
+          "name_en": "Haritalika Teej"
+        },
+        {
+          "month": 6,
+          "day": 18,
+          "weekday": "Sun",
+          "scope": "women",
+          "ref": "3(ख)",
+          "name_ne": "जितिया पर्व",
+          "name_en": "Jitiya Parva"
+        },
+        {
+          "month": 10,
+          "day": 28,
+          "weekday": "Thu",
+          "scope": "education",
+          "ref": "4",
+          "name_ne": "वसन्त पञ्चमी",
+          "name_en": "Basanta Panchami"
+        },
+        {
+          "month": 5,
+          "day": 13,
+          "weekday": "Sat",
+          "scope": "kathmandu-valley",
+          "ref": "5(क)",
+          "name_ne": "गाईजात्रा",
+          "name_en": "Gai Jatra"
+        },
+        {
+          "month": 6,
+          "day": 9,
+          "weekday": "Fri",
+          "scope": "kathmandu-valley",
+          "ref": "5(ख)",
+          "name_ne": "इन्द्रजात्रा",
+          "name_en": "Indra Jatra"
+        },
+        {
+          "month": 12,
+          "day": 23,
+          "weekday": "Tue",
+          "scope": "kathmandu-valley",
+          "ref": "5(घ)",
+          "name_ne": "घोडेजात्रा",
+          "name_en": "Ghode Jatra"
+        },
+        {
+          "month": 1,
+          "day": 18,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "6.१(क)",
+          "name_ne": "विश्व मजदुर दिवस",
+          "name_en": "International Labour Day"
+        },
+        {
+          "month": 2,
+          "day": 15,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "6.१(ख)",
+          "name_ne": "गणतन्त्र दिवस",
+          "name_en": "Republic Day"
+        },
+        {
+          "month": 6,
+          "day": 3,
+          "weekday": "Sat",
+          "scope": "national",
+          "ref": "6.१(ग)",
+          "name_ne": "संविधान दिवस (राष्ट्रिय दिवस)",
+          "name_en": "Constitution Day"
+        },
+        {
+          "month": 10,
+          "day": 16,
+          "weekday": "Sat",
+          "scope": "national",
+          "ref": "6.१(घ)",
+          "name_ne": "सहिद दिवस",
+          "name_en": "Martyrs' Day"
+        },
+        {
+          "month": 11,
+          "day": 7,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "6.१(ङ)",
+          "name_ne": "राष्ट्रिय प्रजातन्त्र दिवस",
+          "name_en": "Democracy Day"
+        },
+        {
+          "month": 11,
+          "day": 24,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "6.१(च)",
+          "name_ne": "अन्तर्राष्ट्रिय महिला दिवस",
+          "name_en": "International Women's Day"
+        },
+        {
+          "month": 8,
+          "day": 17,
+          "weekday": "Thu",
+          "scope": "disability",
+          "ref": "6.२",
+          "name_ne": "अन्तर्राष्ट्रिय अपाङ्गता दिवस",
+          "name_en": "International Day of Persons with Disabilities"
+        },
+        {
+          "month": 1,
+          "day": 18,
+          "weekday": "Fri",
+          "scope": "national",
+          "ref": "7.१(क)",
+          "name_ne": "बुद्ध जयन्ती",
+          "name_en": "Buddha Jayanti"
+        },
+        {
+          "month": 9,
+          "day": 27,
+          "weekday": "Mon",
+          "scope": "national",
+          "ref": "7.१(ख)",
+          "name_ne": "पृथ्वी जयन्ती (राष्ट्रिय एकता दिवस)",
+          "name_en": "Prithvi Jayanti (National Unity Day)"
+        },
+        {
+          "month": 7,
+          "day": 25,
+          "weekday": "Wed",
+          "scope": "community-birth-anniversary",
+          "ref": "7.२(क)",
+          "name_ne": "फाल्गुनन्द जयन्ती (किराँत)",
+          "name_en": "Falgunanda Jayanti (Kirat)"
+        },
+        {
+          "month": 2,
+          "day": 21,
+          "weekday": "Thu",
+          "scope": "office-open",
+          "ref": "8(क)",
+          "name_ne": "जातीय भेदभाव तथा छुवाछुत उन्मूलन राष्ट्रिय दिवस (कार्यालय खुल्ने)",
+          "name_en": "Caste Discrimination Eradication Day (offices open)"
+        },
+        {
+          "month": 5,
+          "day": 22,
+          "weekday": "Mon",
+          "scope": "office-open",
+          "ref": "8(ख)",
+          "name_ne": "निजामती सेवा दिवस (कार्यालय खुल्ने)",
+          "name_en": "Civil Service Day (offices open)"
+        },
+        {
+          "month": 5,
+          "day": 23,
+          "weekday": "Tue",
+          "scope": "office-open",
+          "ref": "8(ग)",
+          "name_ne": "जेनजी सहिद दिवस (कार्यालय खुल्ने)",
+          "name_en": "Gen Z Martyrs' Day (offices open)"
+        }
+      ]
+    }
+  }
+}

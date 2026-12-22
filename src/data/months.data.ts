@@ -5,7 +5,7 @@
  * Bikram Sambat month lengths are irregular and cannot be derived by formula.
  * They are determined astronomically and published by the Nepal Calendar
  * Determination Committee. This file contains the official day-counts per
- * month, per year, from 2079 BS through 2090 BS.
+ * month, per year, from 2000 BS through 2100 BS.
  *
  * Format: each array index corresponds to a month:
  *   [0] Baisakh, [1] Jestha, [2] Ashadh, [3] Shrawan,
@@ -110,7 +110,7 @@ export const BS_MONTH_DATA: Record<number, MonthDaysTuple> = {
   "2078": [31, 31, 31, 32, 31, 31, 30, 29, 30, 29, 30, 30],
   "2079": [31, 31, 32, 31, 31, 31, 30, 29, 30, 29, 30, 30],
   "2080": [31, 32, 31, 32, 31, 30, 30, 30, 29, 29, 30, 30],
-  "2081": [31, 32, 31, 32, 31, 30, 30, 30, 30, 30, 29, 30],
+  "2081": [31, 32, 31, 32, 31, 30, 30, 30, 29, 30, 29, 31],
   "2082": [31, 31, 32, 31, 31, 31, 30, 29, 30, 29, 30, 30],
 
 

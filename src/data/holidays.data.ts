@@ -22,9 +22,20 @@
 import type { NepaliHoliday } from "../types";
 
 
-// Scraped by AI from official government websites and their provided downloadable pdf documents
+// Sources — Nepal Rajpatra (Gazette), Part 5, Ministry of Home Affairs notices:
+//   - BS 2080: Vol. 72, No. 65 (published BS 2079-12-02)
+//   - BS 2081: Vol. 73, No. 54, Notice 1 (published BS 2080-10-29);
+//     Notice 2 of the same Gazette cancels the 2080 Janayuddha Diwas holiday.
+//   - BS 2083: Vol. 75, No. 67 (published BS 2082-11-18)
+// BS 2082 has not been checked against a Gazette (none on hand) — its data
+// below is unverified. Holidays the Gazettes list without a BS date (Eid,
+// Muhammad's birthday, Guru Nanak Jayanti 2083, Bhoto Jatra, Siruwa Pawani)
+// are kept out of the data rather than guessed.
 export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
-  // ── 2080 BS ── (All public holidays per official Gazette)
+  // ── 2080 BS ── (per Nepal Rajpatra Part 5, Vol. 72, No. 65, BS 2079-12-02)
+  // Note: the Janayuddha Diwas holiday on Falgun 1 (2080) was published in
+  // this Gazette and then cancelled by Notice 2 of the BS 2081 Gazette
+  // (Vol. 73, No. 54), so it is intentionally absent below.
   2080: [
     // ═══════════════════════════════════════════════════════════════
     // Dashain Holidays (Kartik 4 – Kartik 9)
@@ -54,7 +65,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     { month: 5, day: 20, name: "Krishna Janmashtami", nameNp: "कृष्ण जन्माष्टमी", scope: "national" },
     { month: 6, day: 28, name: "Ghatasthapana", nameNp: "घटस्थापना", scope: "national" },
     { month: 8, day: 3, name: "Chhath Parva", nameNp: "छठ पर्व", scope: "national" },
-    { month: 8, day: 10, name: "Udhauli Parva / Yomari Punhi", nameNp: "उधौली पर्व / योमरी पुन्हि", scope: "national" },
+    { month: 9, day: 10, name: "Udhauli Parva / Yomari Punhi", nameNp: "उधौली पर्व / योमरी पुन्हि", scope: "national" },
     { month: 9, day: 9, name: "Christmas", nameNp: "क्रिसमस", scope: "national" },
     { month: 9, day: 15, name: "Tamu Lhosar", nameNp: "तमु ल्होसार", scope: "national" },
     { month: 10, day: 1, name: "Maghi Parva / Maghe Sankranti", nameNp: "माघी पर्व / माघे संक्रान्ति", scope: "national" },
@@ -71,7 +82,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     // Public Holidays on Ethnic Festivals (respective communities)
     // ═══════════════════════════════════════════════════════════════
     { month: 5, day: 14, name: "Gaijatra", nameNp: "गाईजात्रा", scope: "ethnic" },
-    { month: 5, day: 10, name: "Gaura Parva", nameNp: "गौरा पर्व", scope: "ethnic" },
+    { month: 5, day: 7, name: "Gaura Parva", nameNp: "गौरा पर्व", scope: "ethnic" },
     // Siruwa Pawani — observed in Jhapa, Morang, Sunsari, Siraha, Saptari (date not fixed in source)
 
     // ═══════════════════════════════════════════════════════════════
@@ -83,7 +94,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     // ═══════════════════════════════════════════════════════════════
     // Education Institutions Only
     // ═══════════════════════════════════════════════════════════════
-    { month: 10, day: 21, name: "Basanta Panchami / Saraswati Puja", nameNp: "बसन्त पञ्चमी / सरस्वती पूजा", scope: "education" },
+    { month: 11, day: 2, name: "Basanta Panchami / Saraswati Puja", nameNp: "बसन्त पञ्चमी / सरस्वती पूजा", scope: "education" },
 
     // ═══════════════════════════════════════════════════════════════
     // Jatra Holidays (Kathmandu Valley Only)
@@ -99,9 +110,8 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     { month: 1, day: 18, name: "May Day / Labour Day", nameNp: "मे दिन / श्रमिक दिवस", scope: "observed" },
     { month: 2, day: 15, name: "Republic Day", nameNp: "गणतन्त्र दिवस", scope: "observed" },
     { month: 6, day: 3, name: "Constitution Day", nameNp: "संविधान दिवस", scope: "observed" },
-    { month: 10, day: 16, name: "Martyrs Day", nameNp: "शहिद दिवस", scope: "observed" },
     { month: 11, day: 7, name: "Democracy Day", nameNp: "प्रजातन्त्र दिवस", scope: "observed" },
-    { month: 11, day: 24, name: "International Women's Day", nameNp: "अन्तर्राष्ट्रिय महिला दिवस", scope: "observed" },
+    { month: 11, day: 25, name: "International Women's Day", nameNp: "अन्तर्राष्ट्रिय महिला दिवस", scope: "observed" },
 
     // ═══════════════════════════════════════════════════════════════
     // For People with Disabilities Only
@@ -113,7 +123,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     // ═══════════════════════════════════════════════════════════════
     { month: 1, day: 22, name: "Buddha Jayanti", nameNp: "बुद्ध जयन्ती", scope: "birth-anniversary" },
     { month: 7, day: 25, name: "Falgunanda Jayanti", nameNp: "फाल्गुनन्द जयन्ती", scope: "birth-anniversary" },
-    { month: 7, day: 30, name: "Guru Nanak Jayanti", nameNp: "गुरु नानक जयन्ती", scope: "birth-anniversary" },
+    { month: 8, day: 11, name: "Guru Nanak Jayanti", nameNp: "गुरु नानक जयन्ती", scope: "birth-anniversary" },
     { month: 9, day: 27, name: "Prithvi Jayanti", nameNp: "पृथ्वी जयन्ती", scope: "birth-anniversary" },
     // Prophet Muhammad Birth Anniversary — date announced per lunar calendar
 
@@ -122,9 +132,10 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     // ═══════════════════════════════════════════════════════════════
     { month: 2, day: 21, name: "Ethnic Discrimination and Untouchability Eradication National Day", nameNp: "जातीय भेदभाव र छुवाछुत उन्मूलन राष्ट्रिय दिवस", scope: "office-open" },
     { month: 5, day: 22, name: "Civil Service Day", nameNp: "निजामती सेवा दिवस", scope: "office-open" },
+    { month: 10, day: 16, name: "Martyrs Day", nameNp: "शहिद दिवस", scope: "office-open" },
   ],
 
-  // ── 2081 BS ── (All public holidays per official Gazette)
+  // ── 2081 BS ── (per Nepal Rajpatra Part 5, Vol. 73, No. 54, Notice 1, BS 2080-10-29)
   2081: [
     // ═══════════════════════════════════════════════════════════════
     // Dashain Holidays (Ashoj 24 – Ashoj 28)
@@ -178,7 +189,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     // Women Holidays
     // ═══════════════════════════════════════════════════════════════
     { month: 5, day: 21, name: "Haritalika Teej", nameNp: "हरितालिका तीज", scope: "women" },
-    { month: 6, day: 1, name: "Jitiya Festival", nameNp: "जितिया पर्व", scope: "women" },
+    { month: 6, day: 9, name: "Jitiya Festival", nameNp: "जितिया पर्व", scope: "women" },
 
     // ═══════════════════════════════════════════════════════════════
     // Education Institutions Only
@@ -189,7 +200,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     // Jatra Holidays (Kathmandu Valley Only)
     // ═══════════════════════════════════════════════════════════════
     { month: 5, day: 4, name: "Gai Jatra", nameNp: "गाईजात्रा", scope: "kathmandu-valley" },
-    { month: 6, day: 9, name: "Indra Jatra", nameNp: "इन्द्रजात्रा", scope: "kathmandu-valley" },
+    { month: 6, day: 1, name: "Indra Jatra", nameNp: "इन्द्रजात्रा", scope: "kathmandu-valley" },
     // Bhoto Jatra — observed on the day of the event (no fixed calendar date)
     { month: 12, day: 16, name: "Ghode Jatra", nameNp: "घोडेजात्रा", scope: "kathmandu-valley" },
 
@@ -224,7 +235,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     { month: 5, day: 22, name: "Civil Service Day", nameNp: "निजामती सेवा दिवस", scope: "office-open" },
   ],
 
-  // ── 2082 BS ── (All public holidays per official Gazette)
+  // ── 2082 BS ── (NOT checked against a Gazette — no Gazette on hand; unverified)
   2082: [
     // ═══════════════════════════════════════════════════════════════
     // Dashain Holidays (Ashoj 13 – Ashoj 18)
@@ -325,7 +336,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     { month: 5, day: 22, name: "Civil Service Day", nameNp: "निजामती सेवा दिवस", scope: "office-open" },
   ],
 
-  // ── 2083 BS ── (All public holidays per official Gazette)
+  // ── 2083 BS ── (per Nepal Rajpatra Part 5, Vol. 75, No. 67, BS 2082-11-18)
   2083: [
     // ═══════════════════════════════════════════════════════════════
     // Dashain Holidays (Ashoj 31 – Kartik 6)

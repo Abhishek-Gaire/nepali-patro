@@ -573,4 +573,8 @@ MIT © [Abhishek Gaire](https://github.com/Abhishek-Gaire)
 ## 🙏 Acknowledgements
 
 - Month-length data sourced from official publications of the **Nepal Calendar Determination Committee** (नेपाल पञ्चाङ्ग निर्णायक समिति) and maintained year tables in the repository.
-- Holiday lists based on **Government of Nepal public holiday notifications**.
+- Holiday lists verified against **Nepal Rajpatra (Gazette), Part 5, Ministry of Home Affairs notices**:
+  - BS 2080 — Vol. 72, No. 65 (published BS 2079-12-02)
+  - BS 2081 — Vol. 73, No. 54, Notice 1 (published BS 2080-10-29); Notice 2 cancels the 2080 Janayuddha Diwas holiday on Falgun 1
+  - BS 2083 — Vol. 75, No. 67 (published BS 2082-11-18)
+- **BS 2082 is unverified** — no Gazette for that year was on hand when the holiday data was checked, so its entries are left unchanged and should not be treated as Gazette-verified. Holidays the Gazettes list without a BS date (Eid, Muhammad's birthday, Guru Nanak Jayanti 2083, Bhoto Jatra, Siruwa Pawani) are likewise excluded rather than guessed.
