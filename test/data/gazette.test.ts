@@ -3,6 +3,7 @@
  *   - BS 2080: Part 5, Vol. 72, No. 65 (published BS 2079-12-02)
  *   - BS 2081: Part 5, Vol. 73, No. 54, Notice 1 (published BS 2080-10-29;
  *     Notice 2 cancels the 2080 Janayuddha Diwas holiday on Falgun 1)
+ *   - BS 2082: Part 5, Vol. 74, No. 59 (published BS 2081-11-15)
  *   - BS 2083: Part 5, Vol. 75, No. 67 (published BS 2082-11-18)
  *
  * The fixture (test/fixtures/gazette-holidays.json) was transcribed by hand
@@ -11,8 +12,7 @@
  *      weekday printed in the Gazette, and
  *   2. the holiday is present in NEPALI_HOLIDAYS[year] on that month/day
  *      (ranges such as Dashain/Tihar are checked on every day of the range).
- * Cancelled entries must be absent. BS 2082 has no Gazette on hand and is
- * intentionally not covered here.
+ * Cancelled entries must be absent.
  */
 import { describe, it, expect } from "vitest";
 import { convertBStoAD, convertADtoBS } from "../../src/core/converter";

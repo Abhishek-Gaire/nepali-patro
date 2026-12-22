@@ -26,11 +26,11 @@ import type { NepaliHoliday } from "../types";
 //   - BS 2080: Vol. 72, No. 65 (published BS 2079-12-02)
 //   - BS 2081: Vol. 73, No. 54, Notice 1 (published BS 2080-10-29);
 //     Notice 2 of the same Gazette cancels the 2080 Janayuddha Diwas holiday.
+//   - BS 2082: Vol. 74, No. 59 (published BS 2081-11-15)
 //   - BS 2083: Vol. 75, No. 67 (published BS 2082-11-18)
-// BS 2082 has not been checked against a Gazette (none on hand) — its data
-// below is unverified. Holidays the Gazettes list without a BS date (Eid,
-// Muhammad's birthday, Guru Nanak Jayanti 2083, Bhoto Jatra, Siruwa Pawani)
-// are kept out of the data rather than guessed.
+// Holidays the Gazettes list without a BS date (Eid, Muhammad's birthday,
+// Guru Nanak Jayanti, Bhoto Jatra, Siruwa Pawani) are kept out of the data
+// rather than guessed.
 export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
   // ── 2080 BS ── (per Nepal Rajpatra Part 5, Vol. 72, No. 65, BS 2079-12-02)
   // Note: the Janayuddha Diwas holiday on Falgun 1 (2080) was published in
@@ -235,7 +235,7 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     { month: 5, day: 22, name: "Civil Service Day", nameNp: "निजामती सेवा दिवस", scope: "office-open" },
   ],
 
-  // ── 2082 BS ── (NOT checked against a Gazette — no Gazette on hand; unverified)
+  // ── 2082 BS ── (per Nepal Rajpatra Part 5, Vol. 74, No. 59, BS 2081-11-15)
   2082: [
     // ═══════════════════════════════════════════════════════════════
     // Dashain Holidays (Ashoj 13 – Ashoj 18)
@@ -260,7 +260,6 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     // Public Holidays on National Festivals (17 days)
     // ═══════════════════════════════════════════════════════════════
     { month: 1, day: 1, name: "Nepali New Year", nameNp: "नयाँ वर्ष", scope: "national" },
-    { month: 1, day: 5, name: "Ram Navami", nameNp: "राम नवमी", scope: "national" },
     { month: 1, day: 29, name: "Ubauli Parva", nameNp: "उबौली पर्व", scope: "national" },
     { month: 4, day: 24, name: "Rakshya Bandhan", nameNp: "रक्षा बन्धन", scope: "national" },
     { month: 4, day: 31, name: "Krishna Janmashtami", nameNp: "कृष्ण जन्माष्टमी", scope: "national" },
@@ -274,7 +273,8 @@ export const NEPALI_HOLIDAYS: Record<number, NepaliHoliday[]> = {
     { month: 11, day: 3, name: "Maha Shivaratri", nameNp: "महाशिवरात्रि", scope: "national" },
     { month: 11, day: 6, name: "Gyalpo Lhosar", nameNp: "ग्याल्पो ल्होसार", scope: "national" },
     { month: 11, day: 18, name: "Fagu Purnima", nameNp: "फागु पुन्हि", scope: "national" },
-    { month: 12, day: 1, name: "Fagu Purnima", nameNp: "फागु पुन्हि", scope: "national" },
+    { month: 11, day: 19, name: "Fagu Purnima", nameNp: "फागु पुन्हि", scope: "national" },
+    { month: 12, day: 13, name: "Ram Navami", nameNp: "राम नवमी", scope: "national" },
     // Eid dates are lunar-dependent and announced separately each year:
     // { month: ?, day: ?, name: "Bakar Eid (Eid Ul Fitr)", nameNp: "बकर ईद", scope: "national" },
     // { month: ?, day: ?, name: "Eid Ul Adha", nameNp: "ईद उल अधा", scope: "national" },
